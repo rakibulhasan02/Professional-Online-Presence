@@ -1,0 +1,100 @@
+/* *{
+    background-color: darkgray;
+   color: white;
+   border: 3px;
+   padding: 2px;
+} */
+header {
+    
+   background-color: rgb(37, 61, 62);
+    color: white;
+    padding: 20px 0;
+}
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+    body{
+        line-height: 1.6;
+        color: #333;
+    
+    }
+    nav {
+        width: 90%;
+        margin: auto;
+       display: flex;
+        color:white;
+        justify-content: space-between;
+       align-items: center;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+    }
+    nav ul li {
+        margin-left: 20px;
+
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        text-transform: uppercase;
+    }
+    nav ul li a:hover {
+            text-decoration: underline;
+        }
+    .hero {
+        height: 90vh;
+        background:linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url("../images/bck.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        
+        
+    }
+.hero h1  {
+    color: white;
+    font-size: 3rem;
+  
+ 
+}
+.hero p {
+    color: white;
+    
+    margin:  15px 0;
+    max-width: 500px;
+}
+.hero a{
+    display: inline-block;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 30px;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 18px;
+}
+.hero_content {
+    width: 90%;
+    margin: auto;
+}
+.btn{
+    background-color: rgb(37, 61, 62);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: rgb(25, 40, 41);
+}
+footer{
+    background-color: rgb(140, 182, 184);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 10px 0;
+}
